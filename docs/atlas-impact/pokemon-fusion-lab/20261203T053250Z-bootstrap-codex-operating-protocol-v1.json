@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "app": "pokemon-fusion-lab",
+  "disposition": "no-impact",
+  "fingerprint": "sha256:e4cc2ed8339e46e39f9fbdff0cf4450ae47fff1811886ddb090f33131446f414",
+  "coverage": {
+    "active": 2,
+    "retired": 0
+  },
+  "affected": [],
+  "summary": "Changes cover repository guidance and task documentation only. No application or environment workflow changes. Atlas counts were recalculated from the MHControl catalog."
+}

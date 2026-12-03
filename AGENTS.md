@@ -12,3 +12,17 @@ Every Codex development task must assess Atlas documentation impact during the a
 - Commit a new assessment record using the [Atlas engineering standard](https://github.com/mbh0003-ctrl/mhcontrol/blob/main/docs/ENGINEERING_CONTINUITY.md#atlas-documentation-impact). Link the companion MHControl change for cross-repository work.
 
 Atlas scope: `pokemon-fusion-lab`.
+
+## MHControl operating standards
+
+**Shared policy version 1.0.0** · [Canonical MHControl policy and synchronization procedure](https://github.com/mbh0003-ctrl/mhcontrol/blob/main/docs/standards/codex-operating-protocol.md)
+
+- Complete explicitly authorized development, verification, PR management, deployment and live smoke tests in one task when practical. Reuse approvals already granted for the same scope. Visual or design approval covers the design only.
+- Avoid duplicate investigations, unnecessary subagents, repeated deployments and excessive documentation. Use targeted checks during development and reuse passing CI against the same tested commit when its evidence still applies. Satisfy all required checks before merging. Skip optional application builds for documentation-only changes.
+- With explicit Production release approval, verify the approved PR and required checks, merge under GitHub branch protections and use the existing Vercel Git integration where configured. Follow any approved repository-specific release path. Confirm the merged commit is Ready in Production, verify the intended hostname, smoke-test affected live workflows and report the live URL, deployed commit and outcome. Preview success only verifies Preview.
+- Obtain explicit scoped owner approval for Production database migrations, destructive changes, authentication or authorization changes, credential transfers or rotations, Production access-control changes and significant infrastructure modifications. Never bypass required security checks.
+- Report completed work, PR and commit, verification, actual deployment status and blockers. Preserve repository-specific safeguards. Synchronize the shared section and version through reviewed PRs.
+
+## Project workflow
+
+Use `npm run build` for application changes. Use `vercel dev` to exercise `/api/generate` and keep Venice credentials server-side.
